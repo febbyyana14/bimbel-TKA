@@ -1,2 +1,2 @@
 // Satu-satunya nilai di frontend: alamat Web App (/exec). Bukan rahasia.
-window.APP_CONFIG = { GAS_URL: 'https://script.google.com/macros/s/AKfycbzmj0JQm8xvq4TnpvZEInTeNntUnjT8D3gr2bhu1eh9tlVNN8FVNOcw7tDtoPBXwdzdxA/exec' };
+window.APP_CONFIG = { GAS_URL: 'https://script.google.com/macros/s/AKfycbya0_qdzZAQErAzcCc2IDeTqUkuTakMDvi8f-Q9h9mEKmdhQGSDKbrbkmOu0E6Mvpms/exec' };
